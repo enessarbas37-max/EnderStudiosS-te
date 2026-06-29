@@ -1,0 +1,119 @@
+/* Genel Ayarlar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    /* Arka plana senin gönderdiğin bg.png görselini sabitliyoruz */
+    background: url('ChatGPT Image 21 Haz 2026 22_04_03.png') no-repeat center center fixed;
+    background-size: cover;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Üst Menü (Navbar) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: rgba(15, 10, 25, 0.85); /* Saydam koyu mor arka plan */
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid #a855f7;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #a855f7;
+    text-shadow: 0 0 10px rgba(168, 85, 247, 0.6);
+}
+
+.discord-btn {
+    background: #5865F2; /* Discord'un kendi orijinal mavisi */
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(88, 101, 242, 0.4);
+}
+
+.discord-btn:hover {
+    background: #4752c4;
+    transform: translateY(-2px);
+}
+
+/* İçerik Düzeni */
+.container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.section-title {
+    font-size: 3rem;
+    margin-bottom: 40px;
+    text-shadow: 0 0 15px rgba(168, 85, 247, 0.8);
+    color: #f3e8ff;
+}
+
+/* Kartların Izgara (Grid) Düzeni */
+.team-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    width: 100%;
+    max-width: 1000px;
+}
+
+/* Kurucu Kartları */
+.card {
+    background: rgba(20, 15, 35, 0.8); /* Kartların arkası hafif saydam koyu mor */
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(168, 85, 247, 0.3);
+    padding: 30px 40px;
+    border-radius: 12px;
+    text-align: center;
+    min-width: 200px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #a855f7;
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+}
+
+.card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.role {
+    font-size: 0.95rem;
+    color: #cbd5e1;
+}
+
+/* Kişilere Özel Renkler */
+.main-owner {
+    color: #f43f5e; /* Lyon için kırmızı tonu */
+    font-weight: bold;
+}
+
+.developer {
+    color: #38bdf8; /* Senin için (Locking) mavi yazılımcı tonu */
+    font-weight: bold;
+} 
